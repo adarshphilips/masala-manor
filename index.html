@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masala Manor — South Indian Kitchen</title>
+  <meta name="description" content="Experience authentic South Indian cuisine at Masala Manor — stone-ground dosas, Chettinad curries, coastal Malabar dishes, and degree filter coffee." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Masala Manor Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 3L37 20L20 37L3 20L20 3Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 9L31 20L20 31L9 20L20 9Z" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="20" cy="20" r="3" fill="currentColor"/>
+          <circle cx="20" cy="13" r="1.2" fill="currentColor"/>
+          <circle cx="20" cy="27" r="1.2" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.2" fill="currentColor"/>
+          <circle cx="27" cy="20" r="1.2" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Masala Manor</span>
+          <span class="brand-sub">South Indian Kitchen</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="booking.html" class="nav-link">Book a Table</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="shortlist-btn" data-open-plate aria-label="Open tasting plate shortlist">
+          <span>Plate</span>
+          <span class="shortlist-count">0</span>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">Reserve</a>
+        <button type="button" class="nav-toggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="brand-name" style="color: var(--accent-brass-light);">Masala Manor</span>
+        <button type="button" class="drawer-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="booking.html">Book a Table</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p style="margin-bottom: 0.4rem;">14 Heritage Lane, Indiranagar<br />Bengaluru 560038</p>
+        <p>+91 80 4123 7890</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="hero">
+    <img src="images/hero-spread.jpg" alt="Traditional South Indian feast served on a fresh banana leaf with masala dosa, idli, chutneys, and brass bowls" class="hero-bg" />
+    <div class="hero-overlay"></div>
+    <div class="container">
+      <div class="hero-content">
+        <span class="eyebrow left on-dark">Est. 1998 · Neighborhood Dining</span>
+        <h1 class="hero-title">Where Southern Spices Become <em>Heirloom Craft</em></h1>
+        <p class="hero-subtitle">
+          From crispy ghee-roast dosas and temple-town tiffins to bold Chettinad pepper curries and brass-poured degree filter coffee — step inside a warm celebration of South India's living kitchens.
+        </p>
+        <div class="hero-ctas">
+          <a href="booking.html" class="btn btn-primary">Book a Table</a>
+          <a href="menu.html" class="btn btn-outline-light">Explore Menu</a>
+        </div>
+        <div class="hero-meta">
+          <div class="hero-meta-item">
+            <strong>4 Regions</strong>
+            <span>Tamil Nadu · Kerala · Karnataka · Andhra</span>
+          </div>
+          <div class="hero-meta-item">
+            <strong>25+ Years</strong>
+            <span>Family-led Culinary Tradition</span>
+          </div>
+          <div class="hero-meta-item">
+            <strong>Fresh Daily</strong>
+            <span>Stone-Ground Batters & Spices</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="info-strip" aria-label="Hours and Location">
+    <div class="container info-strip-grid">
+      <div class="info-strip-item">
+        <span class="info-strip-label">Lunch & Tiffin</span>
+        <span class="info-strip-value">Tue – Sun · 12:00 PM – 3:30 PM</span>
+      </div>
+      <div class="info-strip-item">
+        <span class="info-strip-label">Dinner Service</span>
+        <span class="info-strip-value">Tue – Sun · 6:30 PM – 10:30 PM</span>
+      </div>
+      <div class="info-strip-item">
+        <span class="info-strip-label">Reservations</span>
+        <span class="info-strip-value">+91 80 4123 7890</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-grid">
+      <div class="split-media reveal">
+        <div class="arch-frame">
+          <img src="images/restaurant-interior.jpg" alt="Warm cozy interior of Masala Manor dining room" />
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow left">Our Story</span>
+        <h2 class="section-title">A Cozy Kitchen Built on Memory & Slow Fire</h2>
+        <div class="prose" style="margin-top: 1.25rem;">
+          <p>
+            Masala Manor began as a family kitchen rooted in the courtyard homes of Karaikudi and the misty coffee estates of Chikmagalur. Today, our intimate dining room brings together four great culinary traditions under one warm roof.
+          </p>
+          <p>
+            Every morning starts before dawn: soaking heirloom ponni rice and urad dal, roasting Tellicherry peppercorns and sundried Ramnad chilies, and pressing fresh coconut milk for our stews and payasams.
+          </p>
+        </div>
+        <blockquote class="signature-quote">
+          “Great South Indian food is never rushed — it ferments overnight, blooms in hot ghee, and arrives with generosity.”
+        </blockquote>
+        <a href="about.html" class="btn btn-outline">About Masala Manor</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Signature Plates</span>
+        <h2 class="section-title">From the Hearth & Banana Leaf</h2>
+        <p class="section-lead">
+          A curated glimpse into the dishes our regulars return for every weekend — crafted fresh to order.
+        </p>
+      </div>
+
+      <div class="card-grid-3">
+        <article class="dish-showcase-card reveal">
+          <div class="dish-showcase-img">
+            <img src="images/dosa-platter.jpg" alt="Crispy golden ghee roast masala dosa on a banana leaf with chutneys and sambar" />
+            <span class="dish-tag">Signature Tiffin</span>
+          </div>
+          <div class="dish-showcase-body">
+            <div class="dish-showcase-head">
+              <h3>Ghee Roast Masala Dosa</h3>
+              <span class="dish-price">₹340</span>
+            </div>
+            <p>
+              Lacy, crisp fermented crepe glazed in cultured A2 ghee with spiced potato masala, heirloom sambar, and three stone-ground chutneys.
+            </p>
+            <div class="dish-showcase-foot">
+              <span>Vegetarian · Gluten-Free</span>
+              <a href="menu.html" style="color: var(--accent-terracotta); font-weight: 600;">View Menu →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-showcase-card reveal">
+          <div class="dish-showcase-img">
+            <img src="images/chettinad-curry.jpg" alt="Rich Chettinad pepper curry in brass kadai beside flaky Malabar parotta" />
+            <span class="dish-tag">Chettinad Classic</span>
+          </div>
+          <div class="dish-showcase-body">
+            <div class="dish-showcase-head">
+              <h3>Chettinad Milagu Curry</h3>
+              <span class="dish-price">₹580</span>
+            </div>
+            <p>
+              Slow-simmered in freshly pounded black pepper, kalpasi stone flower, star anise, and caramelized shallots — ideal with flaky Malabar parotta.
+            </p>
+            <div class="dish-showcase-foot">
+              <span>Fiery · Gluten-Free</span>
+              <a href="menu.html" style="color: var(--accent-terracotta); font-weight: 600;">View Menu →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="dish-showcase-card reveal">
+          <div class="dish-showcase-img">
+            <img src="images/filter-coffee.jpg" alt="Frothy South Indian degree filter coffee in traditional brass davara tumbler" />
+            <span class="dish-tag">House Ritual</span>
+          </div>
+          <div class="dish-showcase-body">
+            <div class="dish-showcase-head">
+              <h3>Degree Filter Coffee</h3>
+              <span class="dish-price">₹190</span>
+            </div>
+            <p>
+              Single-estate Chikmagalur peaberry roast slow-dripped in brass percolators and pulled high into velvety frothy milk inside a gleaming davara.
+            </p>
+            <div class="dish-showcase-foot">
+              <span>Vegetarian · Gluten-Free</span>
+              <a href="menu.html" style="color: var(--accent-terracotta); font-weight: 600;">View Menu →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div style="text-align: center; margin-top: 2.75rem;">
+        <a href="menu.html" class="btn btn-primary">Explore Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-teak">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow on-dark">Guest Voices</span>
+        <h2 class="section-title on-dark">Hospitality Remembered Long After Dessert</h2>
+        <p class="section-lead on-dark">
+          Warm service, cozy lighting, and flavors that honor generations of Southern kitchens.
+        </p>
+      </div>
+
+      <div class="card-grid-3">
+        <div class="testimonial-card reveal">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “The Mysore garlic podi dosa and Alleppey fish curry took me straight back to my grandmother’s verandah. Easily the most soulful little restaurant in the city.”
+            </blockquote>
+          </div>
+          <div class="testimonial-author">
+            <strong>Meenakshi Sundaram</strong>
+            <span>Sunday Family Lunch</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “We booked a table for our anniversary dinner. The Chettinad pepper chicken, flaky parotta, and degree filter coffee poured tableside were unforgettable.”
+            </blockquote>
+          </div>
+          <div class="testimonial-author">
+            <strong>Rohan & Priya Nair</strong>
+            <span>Anniversary Dinner</span>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal">
+          <div>
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <blockquote>
+              “Every spice tastes roasted that very morning. The cozy atmosphere and attentive service make you want to linger all evening.”
+            </blockquote>
+          </div>
+          <div class="testimonial-author">
+            <strong>Arjun Deshmukh</strong>
+            <span>Culinary Writer</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <span class="eyebrow on-dark">Reserve Your Table</span>
+        <h2>Join Us for Lunch, Tiffin or an Unhurried Dinner</h2>
+        <p>
+          An intimate dining room serving fresh stone-ground dosas, bold regional curries, and warm degree filter coffee every Tuesday through Sunday.
+        </p>
+        <div class="cta-actions">
+          <a href="booking.html" class="btn btn-brass">Book a Table Now</a>
+          <a href="menu.html" class="btn btn-outline-light">Browse & Shortlist Dishes</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 3L37 20L20 37L3 20L20 3Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 9L31 20L20 31L9 20L20 9Z" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="20" cy="20" r="3" fill="currentColor"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">Masala Manor</span>
+              <span class="brand-sub">South Indian Kitchen</span>
+            </span>
+          </a>
+          <p>
+            Heirloom recipes from Tamil Nadu, Kerala, Karnataka, and Andhra — stone-ground fresh daily and served with timeless Southern warmth.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="booking.html">Book a Table</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul>
+            <li>Tue – Fri: 12 PM – 3:30 PM</li>
+            <li>Tue – Fri: 6:30 PM – 10:30 PM</li>
+            <li>Sat – Sun: 12 PM – 11:00 PM</li>
+            <li>Monday: Closed</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <p>14 Heritage Lane, 100 Feet Road<br />Indiranagar, Bengaluru 560038</p>
+          <p style="margin-top: 0.75rem;">+91 80 4123 7890<br />namaste@masalamanor.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Masala Manor. All rights reserved.</span>
+        <span>Crafted with warm hospitality.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="plate-drawer" id="plate-drawer" aria-hidden="true">
+    <div class="plate-drawer-backdrop"></div>
+    <div class="plate-drawer-panel" role="dialog" aria-label="Your Tasting Plate">
+      <div class="plate-drawer-header">
+        <h3>Your Tasting Plate</h3>
+        <button type="button" class="plate-drawer-close" aria-label="Close plate drawer">&times;</button>
+      </div>
+      <div class="plate-drawer-body" id="plate-drawer-body"></div>
+      <div class="plate-drawer-footer">
+        <div class="plate-total-row">
+          <span>Estimated Total</span>
+          <strong id="plate-drawer-total">₹0</strong>
+        </div>
+        <a href="booking.html" class="btn btn-primary btn-full">Attach to Table Booking</a>
+        <button type="button" id="plate-clear-btn" class="btn btn-outline btn-full btn-sm" style="margin-top: 0.6rem;">Clear Plate</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

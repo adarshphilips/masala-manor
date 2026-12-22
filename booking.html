@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Table — Masala Manor</title>
+  <meta name="description" content="Reserve your table at Masala Manor. Choose your date, dining time, and guest count for instant confirmation." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header solid">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Masala Manor Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 3L37 20L20 37L3 20L20 3Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 9L31 20L20 31L9 20L20 9Z" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="20" cy="20" r="3" fill="currentColor"/>
+          <circle cx="20" cy="13" r="1.2" fill="currentColor"/>
+          <circle cx="20" cy="27" r="1.2" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.2" fill="currentColor"/>
+          <circle cx="27" cy="20" r="1.2" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Masala Manor</span>
+          <span class="brand-sub">South Indian Kitchen</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="booking.html" class="nav-link">Book a Table</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="shortlist-btn" data-open-plate aria-label="Open tasting plate shortlist">
+          <span>Plate</span>
+          <span class="shortlist-count">0</span>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">Reserve</a>
+        <button type="button" class="nav-toggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="brand-name" style="color: var(--accent-brass-light);">Masala Manor</span>
+        <button type="button" class="drawer-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="booking.html">Book a Table</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p style="margin-bottom: 0.4rem;">14 Heritage Lane, Indiranagar<br />Bengaluru 560038</p>
+        <p>+91 80 4123 7890</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="page-hero">
+    <img src="images/hero-spread.jpg" alt="Masala Manor table set with brass bowls and banana leaf feast" class="page-hero-bg" />
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <span class="eyebrow on-dark">Reservations</span>
+      <h1 class="page-hero-title">Book a Table</h1>
+      <p class="page-hero-subtitle">
+        Reserve your table for lunch, tiffin, or dinner. For parties larger than 10 guests, please call us directly.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="booking-layout">
+        <div>
+          <div class="booking-card" id="booking-form-wrap">
+            <h2>Reserve Your Table</h2>
+            <p>Select your date, time slot, party size, and contact details below.</p>
+
+            <form id="booking-form" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="res-date">Preferred Date *</label>
+                  <input type="date" id="res-date" class="form-control" required />
+                  <span class="form-error" id="err-date"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-guests">Number of Guests *</label>
+                  <select id="res-guests" class="form-control">
+                    <option value="1">1 Guest</option>
+                    <option value="2" selected>2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="7">7 Guests</option>
+                    <option value="8">8 Guests</option>
+                    <option value="10">10 Guests (Group)</option>
+                  </select>
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-group full">
+                  <label>Select Time Slot *</label>
+                  <div class="slot-section-label">Lunch & Tiffin Service</div>
+                  <div class="slots-grid" id="lunch-slots"></div>
+                  <div class="slot-section-label" style="margin-top: 0.9rem;">Dinner Service</div>
+                  <div class="slots-grid" id="dinner-slots"></div>
+                  <span class="form-error" id="err-time"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-name">Full Name *</label>
+                  <input type="text" id="res-name" class="form-control" placeholder="e.g. Ananya Krishnan" required />
+                  <span class="form-error" id="err-name"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-phone">Phone Number *</label>
+                  <input type="tel" id="res-phone" class="form-control" placeholder="+91 98765 43210" required />
+                  <span class="form-error" id="err-phone"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-email">Email Address *</label>
+                  <input type="email" id="res-email" class="form-control" placeholder="you@example.com" required />
+                  <span class="form-error" id="err-email"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="res-occasion">Occasion (Optional)</label>
+                  <select id="res-occasion" class="form-control">
+                    <option value="Casual Dining">Casual Dining</option>
+                    <option value="Birthday">Birthday Celebration</option>
+                    <option value="Anniversary">Anniversary Dinner</option>
+                    <option value="Family Gathering">Family Gathering</option>
+                    <option value="Business Lunch">Business Lunch</option>
+                  </select>
+                </div>
+
+                <div class="form-group full">
+                  <label for="res-notes">Dietary Notes or Special Requests</label>
+                  <textarea id="res-notes" class="form-control" placeholder="Allergies, Jain/no-onion-garlic preference, high chair needed, etc."></textarea>
+                </div>
+
+                <div class="form-group full" style="margin-top: 0.4rem;">
+                  <button type="submit" class="btn btn-primary btn-full">Confirm Table Reservation</button>
+                  <p style="font-size: 0.78rem; color: var(--text-soft); text-align: center; margin-top: 0.65rem;">
+                    Demo reservation system — bookings are saved locally in your browser with instant confirmation.
+                  </p>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="booking-card confirmation-panel" id="booking-confirmation" style="display: none;">
+            <div class="confirm-icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                <path d="M20 6L9 17l-5-5" />
+              </svg>
+            </div>
+            <h2>Your Table is Reserved</h2>
+            <p style="color: var(--text-muted); max-width: 440px; margin: 0.5rem auto 0;">
+              Vanakkam! We look forward to hosting you at Masala Manor. Save your reference number below:
+            </p>
+            <div class="confirm-ref" id="conf-ref">MM-0000</div>
+
+            <div class="confirm-details">
+              <p><span>Guest Name</span><strong id="conf-name">—</strong></p>
+              <p><span>Date & Time</span><strong id="conf-datetime">—</strong></p>
+              <p><span>Party Size</span><strong id="conf-guests">—</strong></p>
+              <p><span>Occasion</span><strong id="conf-occasion">—</strong></p>
+            </div>
+
+            <div style="display: flex; justify-content: center; gap: 0.85rem; flex-wrap: wrap;">
+              <button type="button" class="btn btn-primary" id="book-another-btn">Book Another Table</button>
+              <a href="menu.html" class="btn btn-outline">Browse Menu</a>
+            </div>
+          </div>
+
+          <div class="saved-bookings-section">
+            <h3 style="font-size: 1.65rem;">Your Upcoming Reservations</h3>
+            <div id="saved-bookings-list"></div>
+          </div>
+        </div>
+
+        <aside class="summary-sidebar" aria-label="Reservation Summary">
+          <div class="summary-card">
+            <h3>Booking Summary</h3>
+            <div class="summary-row">
+              <span>Date</span>
+              <strong id="sum-date">—</strong>
+            </div>
+            <div class="summary-row">
+              <span>Time</span>
+              <strong id="sum-time">7:30 PM</strong>
+            </div>
+            <div class="summary-row">
+              <span>Guests</span>
+              <strong id="sum-guests">2 Guests</strong>
+            </div>
+            <div class="summary-row" style="border-bottom: none;">
+              <span>Occasion</span>
+              <strong id="sum-occasion">Casual Dining</strong>
+            </div>
+
+            <div class="summary-shortlist" id="sum-shortlist-wrap" style="display: none;">
+              <h4>Attached Tasting Plate</h4>
+              <ul id="sum-shortlist"></ul>
+              <p style="font-size: 0.74rem; color: var(--text-on-dark-muted); margin-top: 0.5rem;">
+                We'll share these preferences with your server upon arrival.
+              </p>
+            </div>
+          </div>
+
+          <div class="info-box">
+            <h4>Dining Guidelines</h4>
+            <ul>
+              <li>• Tables are held for <strong>15 minutes</strong> past the reserved time.</li>
+              <li>• Street & valet parking is available at 14 Heritage Lane.</li>
+              <li>• Closed on Mondays for spice roasting & maintenance.</li>
+              <li>• Need assistance? Call <strong>+91 80 4123 7890</strong>.</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 3L37 20L20 37L3 20L20 3Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 9L31 20L20 31L9 20L20 9Z" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="20" cy="20" r="3" fill="currentColor"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">Masala Manor</span>
+              <span class="brand-sub">South Indian Kitchen</span>
+            </span>
+          </a>
+          <p>
+            Heirloom recipes from Tamil Nadu, Kerala, Karnataka, and Andhra — stone-ground fresh daily and served with timeless Southern warmth.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="booking.html">Book a Table</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul>
+            <li>Tue – Fri: 12 PM – 3:30 PM</li>
+            <li>Tue – Fri: 6:30 PM – 10:30 PM</li>
+            <li>Sat – Sun: 12 PM – 11:00 PM</li>
+            <li>Monday: Closed</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <p>14 Heritage Lane, 100 Feet Road<br />Indiranagar, Bengaluru 560038</p>
+          <p style="margin-top: 0.75rem;">+91 80 4123 7890<br />namaste@masalamanor.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Masala Manor. All rights reserved.</span>
+        <span>Crafted with warm hospitality.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="plate-drawer" id="plate-drawer" aria-hidden="true">
+    <div class="plate-drawer-backdrop"></div>
+    <div class="plate-drawer-panel" role="dialog" aria-label="Your Tasting Plate">
+      <div class="plate-drawer-header">
+        <h3>Your Tasting Plate</h3>
+        <button type="button" class="plate-drawer-close" aria-label="Close plate drawer">&times;</button>
+      </div>
+      <div class="plate-drawer-body" id="plate-drawer-body"></div>
+      <div class="plate-drawer-footer">
+        <div class="plate-total-row">
+          <span>Estimated Total</span>
+          <strong id="plate-drawer-total">₹0</strong>
+        </div>
+        <a href="booking.html" class="btn btn-primary btn-full">Attach to Table Booking</a>
+        <button type="button" id="plate-clear-btn" class="btn btn-outline btn-full btn-sm" style="margin-top: 0.6rem;">Clear Plate</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

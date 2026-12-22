@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — Masala Manor</title>
+  <meta name="description" content="Learn the story and culinary philosophy behind Masala Manor — celebrating 25+ years of homestyle South Indian dining." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header solid">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="Masala Manor Home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M20 3L37 20L20 37L3 20L20 3Z" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M20 9L31 20L20 31L9 20L20 9Z" stroke="currentColor" stroke-width="1.2"/>
+          <circle cx="20" cy="20" r="3" fill="currentColor"/>
+          <circle cx="20" cy="13" r="1.2" fill="currentColor"/>
+          <circle cx="20" cy="27" r="1.2" fill="currentColor"/>
+          <circle cx="13" cy="20" r="1.2" fill="currentColor"/>
+          <circle cx="27" cy="20" r="1.2" fill="currentColor"/>
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Masala Manor</span>
+          <span class="brand-sub">South Indian Kitchen</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="menu.html" class="nav-link">Menu</a>
+        <a href="booking.html" class="nav-link">Book a Table</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="shortlist-btn" data-open-plate aria-label="Open tasting plate shortlist">
+          <span>Plate</span>
+          <span class="shortlist-count">0</span>
+        </button>
+        <a href="booking.html" class="btn btn-primary btn-sm">Reserve</a>
+        <button type="button" class="nav-toggle" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop"></div>
+    <div class="mobile-drawer-panel">
+      <div class="mobile-drawer-head">
+        <span class="brand-name" style="color: var(--accent-brass-light);">Masala Manor</span>
+        <button type="button" class="drawer-close" aria-label="Close menu">&times;</button>
+      </div>
+      <nav class="mobile-drawer-links" aria-label="Mobile Navigation">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="menu.html">Our Menu</a>
+        <a href="booking.html">Book a Table</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <p style="margin-bottom: 0.4rem;">14 Heritage Lane, Indiranagar<br />Bengaluru 560038</p>
+        <p>+91 80 4123 7890</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="page-hero">
+    <img src="images/restaurant-interior.jpg" alt="Inside Masala Manor dining hall" class="page-hero-bg" />
+    <div class="page-hero-overlay"></div>
+    <div class="container">
+      <span class="eyebrow on-dark">Our Story</span>
+      <h1 class="page-hero-title">About Masala Manor</h1>
+      <p class="page-hero-subtitle">
+        Since 1998, Masala Manor has served honest, homestyle South Indian recipes rooted in warmth, patience, and fresh regional spices.
+      </p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container split-grid">
+      <div class="split-media reveal">
+        <div class="rect-frame">
+          <img src="images/restaurant-interior.jpg" alt="Warm cozy interior of Masala Manor dining room" />
+          <div class="frame-caption-badge">
+            <strong>Est. 1998</strong>
+            <span>Neighborhood Kitchen</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow left">About the Restaurant</span>
+        <h2 class="section-title">A Cozy Kitchen Built on Tradition & Warmth</h2>
+        <div class="prose" style="margin-top: 1.25rem;">
+          <p>
+            Masala Manor is an intimate, family-run South Indian restaurant dedicated to honest, homestyle cooking. We started with a simple idea: bring the comforting aromas of Tamil Nadu, Kerala, Karnataka, and Andhra under one welcoming roof.
+          </p>
+          <p>
+            Every morning begins early in our kitchen — wet-grinding rice and lentils for naturally fermented batters, roasting whole spices in small batches, and pressing fresh coconut milk for our stews and desserts.
+          </p>
+          <p>
+            With warm lighting, simple natural textures, and attentive table service, Masala Manor is designed to feel like an unhurried meal at a friend’s home — whether you stop by for a crisp masala dosa or a slow family dinner.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-cream">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="eyebrow">Culinary Philosophy</span>
+        <h2 class="section-title">Four Pillars of Our Kitchen</h2>
+        <p class="section-lead">
+          We never cut corners with pre-ground masalas or frozen batters. Everything begins with raw regional produce.
+        </p>
+      </div>
+
+      <div class="card-grid-4">
+        <div class="pillar-card reveal">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+          </div>
+          <h3>Overnight Fermentation</h3>
+          <p>Heirloom ponni rice and urad dal are wet-ground on granite stones and rested naturally for 14 hours for airy idlis and lacy dosas.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2c2 5 7 7 7 12a7 7 0 1 1-14 0c0-5 5-7 7-12z"/></svg>
+          </div>
+          <h3>Single-Origin Spices</h3>
+          <p>Tellicherry black pepper, Byadagi chilies, Idukki cardamom, and Ramnad shallots are dry-roasted in small batches every morning.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20c8-2 14-8 16-16-8 2-14 8-16 16z"/><path d="M4 20l9-9"/></svg>
+          </div>
+          <h3>Banana Leaf Freshness</h3>
+          <p>Fresh first-press coconut milk, wood-pressed gingelly oil, and tender banana leaves carry aroma naturally without heavy creams.</p>
+        </div>
+
+        <div class="pillar-card reveal">
+          <div class="pillar-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8z"/><path d="M6 2v3M10 2v3M14 2v3"/></svg>
+          </div>
+          <h3>Degree Coffee Ritual</h3>
+          <p>Chikmagalur peaberry beans blended with a hint of chicory, slow-dripped in brass percolators and pulled to silky froth tableside.</p>
+        </div>
+      </div>
+
+      <div class="ornament-divider" style="margin: 4rem auto 3rem;">◆</div>
+
+      <div class="section-header reveal">
+        <span class="eyebrow">Milestones</span>
+        <h2 class="section-title">Our Journey Through the Years</h2>
+      </div>
+
+      <div class="timeline reveal">
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">1998</div>
+          <h3>The First Tawa</h3>
+          <p>Opened as a cozy tiffin and filter coffee house serving weekend banana-leaf meals.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2006</div>
+          <h3>Chettinad & Malabar</h3>
+          <p>Expanded our menu with heirloom spice blends sourced directly from Karaikudi and Wayanad.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">2016</div>
+          <h3>A New Home</h3>
+          <p>Refreshed our neighborhood dining room with warm minimalist interiors and open tiffin service.</p>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">Today</div>
+          <h3>Living Tradition</h3>
+          <p>Welcoming families, regulars, and spice lovers daily for honest South Indian comfort food.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <span class="eyebrow on-dark">Visit Us</span>
+        <h2>Come Taste 25 Years of Southern Heritage</h2>
+        <p>
+          Stop by for a relaxed meal, warm hospitality, and freshly ground spices every Tuesday through Sunday.
+        </p>
+        <div class="cta-actions">
+          <a href="booking.html" class="btn btn-brass">Reserve a Table</a>
+          <a href="menu.html" class="btn btn-outline-light">Explore Our Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M20 3L37 20L20 37L3 20L20 3Z" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 9L31 20L20 31L9 20L20 9Z" stroke="currentColor" stroke-width="1.2"/>
+              <circle cx="20" cy="20" r="3" fill="currentColor"/>
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">Masala Manor</span>
+              <span class="brand-sub">South Indian Kitchen</span>
+            </span>
+          </a>
+          <p>
+            Heirloom recipes from Tamil Nadu, Kerala, Karnataka, and Andhra — stone-ground fresh daily and served with timeless Southern warmth.
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Full Menu</a></li>
+            <li><a href="booking.html">Book a Table</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul>
+            <li>Tue – Fri: 12 PM – 3:30 PM</li>
+            <li>Tue – Fri: 6:30 PM – 10:30 PM</li>
+            <li>Sat – Sun: 12 PM – 11:00 PM</li>
+            <li>Monday: Closed</li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Visit Us</h4>
+          <p>14 Heritage Lane, 100 Feet Road<br />Indiranagar, Bengaluru 560038</p>
+          <p style="margin-top: 0.75rem;">+91 80 4123 7890<br />namaste@masalamanor.in</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Masala Manor. All rights reserved.</span>
+        <span>Crafted with warm hospitality.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="plate-drawer" id="plate-drawer" aria-hidden="true">
+    <div class="plate-drawer-backdrop"></div>
+    <div class="plate-drawer-panel" role="dialog" aria-label="Your Tasting Plate">
+      <div class="plate-drawer-header">
+        <h3>Your Tasting Plate</h3>
+        <button type="button" class="plate-drawer-close" aria-label="Close plate drawer">&times;</button>
+      </div>
+      <div class="plate-drawer-body" id="plate-drawer-body"></div>
+      <div class="plate-drawer-footer">
+        <div class="plate-total-row">
+          <span>Estimated Total</span>
+          <strong id="plate-drawer-total">₹0</strong>
+        </div>
+        <a href="booking.html" class="btn btn-primary btn-full">Attach to Table Booking</a>
+        <button type="button" id="plate-clear-btn" class="btn btn-outline btn-full btn-sm" style="margin-top: 0.6rem;">Clear Plate</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
